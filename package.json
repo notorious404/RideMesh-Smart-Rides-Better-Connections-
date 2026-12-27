@@ -1,0 +1,38 @@
+{
+  "name": "ridemesh-android",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/**/*.test.js",
+    "emulator:approve-captain": "node scripts/emulatorApproveCaptain.mjs",
+    "backend:start": "npm --prefix server start"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/app": "^8.1.1",
+    "@capacitor/camera": "^8.2.8",
+    "@capacitor/cli": "^8.5.1",
+    "@capacitor/core": "^8.5.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/share": "^8.0.3",
+    "bootstrap": "^5.3.3",
+    "canvas-confetti": "^1.9.4",
+    "firebase": "^12.19.0",
+    "i18next": "^27.2.11",
+    "jspdf": "^4.2.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^18.0.3",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

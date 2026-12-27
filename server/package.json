@@ -1,0 +1,22 @@
+{
+  "name": "ridemesh-payment-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated Stage C5 Razorpay Test Mode verification backend for RideMesh (Spark Plan compatible)",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:otp": "node src/otpIndex.js",
+    "dev": "node --watch src/index.js",
+    "dev:otp": "node --watch src/otpIndex.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "firebase-admin": "^13.1.0",
+    "razorpay": "^2.9.6"
+  }
+}
