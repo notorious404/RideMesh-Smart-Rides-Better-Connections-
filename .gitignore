@@ -26,3 +26,36 @@ yarn-error.log*
 
 # Environment files (local configs)
 /.env.*
+
+node_modules/
+server/node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.*
+!server/.env.example
+android/app/google-services.json
+android/**/google-services.json
+*firebase-adminsdk*.json
+*service-account*.json
+serviceAccount*.json
+*.apk
+*.aab
+*.pdf
+*.keystore
+*.jks
+*.pem
+*.p12
+firestore-debug.log
+firebase-debug.log
+ui-debug.log
+.firebase/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.idea/
+*.iml
+
